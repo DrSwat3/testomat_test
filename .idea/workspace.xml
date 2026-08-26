@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f515ee93-796f-4385-bb95-ab0c0e4f2239" name="Changes" comment="Add initial Playwright pytest login test">
+    <list default="true" id="f515ee93-796f-4385-bb95-ab0c0e4f2239" name="Changes" comment="Add Playwright login test suite">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tests/first_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/first_test.py" afterDir="false" />
     </list>
@@ -26,6 +26,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "DrSwat3"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/DrSwat3/testomat_test.git",
+    "accountId": "8259491e-b996-4651-bb85-5d0fc4050e0e"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/.venv/Lib/site-packages/playwright/sync_api/__init__.py" root0="SKIP_INSPECTION" />
   </component>
@@ -50,6 +62,8 @@
     "Python tests.Python tests for first_test.test_login_with_invalid_password.test_login_with_valid_password.executor": "Run",
     "Python tests.Python tests for test.first_test.test_open_home_page.executor": "Run",
     "Python tests.Python tests for tests.first_test.TestLogin.executor": "Run",
+    "Python tests.Python tests for tests.first_test.TestProjects.executor": "Run",
+    "Python tests.Python tests for tests.first_test.TestProjects.test_search_project_in_company.executor": "Run",
     "Python tests.Python tests for tests.first_test.test_login_with_invalid_password.executor": "Run",
     "Python tests.Python tests for tests.first_test.test_open_home_page.executor": "Run",
     "Python.first_test (1).executor": "Run",
@@ -62,7 +76,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "ai.playground.ignore.import.keys.banner.in.settings": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "feature/add-project-tests",
     "ignore_missing_gitignore": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "last_opened_file_path": "C:/Users/drswa/PycharmProjects/PythonProject/testomat_test",
@@ -86,30 +100,6 @@
     </key>
   </component>
   <component name="RunManager" selected="Python tests.Python tests for tests.first_test.TestLogin">
-    <configuration name="first_test (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="testomat_test" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tests/first_test.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="Python tests for first_test.test_login_with_invalid_password.test_login_with_valid_password" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="testomat_test" />
       <option name="ENV_FILES" value="" />
@@ -144,6 +134,40 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="Python tests for tests.first_test.TestProjects" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="testomat_test" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.first_test.TestProjects&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for tests.first_test.TestProjects.test_search_project_in_company" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="testomat_test" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.first_test.TestProjects.test_search_project_in_company&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
     <configuration name="Python tests for tests.first_test.test_login_with_invalid_password" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="testomat_test" />
       <option name="ENV_FILES" value="" />
@@ -161,30 +185,13 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for tests.first_test.test_open_home_page" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="testomat_test" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.first_test.test_open_home_page&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
     <recent_temporary>
       <list>
         <item itemvalue="Python tests.Python tests for tests.first_test.TestLogin" />
+        <item itemvalue="Python tests.Python tests for tests.first_test.TestProjects" />
+        <item itemvalue="Python tests.Python tests for tests.first_test.TestProjects.test_search_project_in_company" />
         <item itemvalue="Python tests.Python tests for first_test.test_login_with_invalid_password.test_login_with_valid_password" />
         <item itemvalue="Python tests.Python tests for tests.first_test.test_login_with_invalid_password" />
-        <item itemvalue="Python.first_test (1)" />
-        <item itemvalue="Python tests.Python tests for tests.first_test.test_open_home_page" />
       </list>
     </recent_temporary>
   </component>
@@ -208,7 +215,7 @@
       <workItem from="1775300341295" duration="1430000" />
       <workItem from="1778060883688" duration="5629000" />
       <workItem from="1779727793116" duration="7500000" />
-      <workItem from="1781669589951" duration="27972000" />
+      <workItem from="1781669589951" duration="32005000" />
     </task>
     <task id="LOCAL-00001" summary="Add initial Playwright pytest login test">
       <option name="closed" value="true" />
@@ -218,7 +225,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781709399473</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Add Playwright login test suite">
+      <option name="closed" value="true" />
+      <created>1781865501645</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1781865501645</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -226,7 +241,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add initial Playwright pytest login test" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add initial Playwright pytest login test" />
+    <MESSAGE value="Add Playwright login test suite" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add Playwright login test suite" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -242,7 +258,7 @@
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/testomat_test$first_test__1_.coverage" NAME="first_test (1) Coverage Results" MODIFIED="1781673445474" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tests" />
     <SUITE FILE_PATH="coverage/testomat_test$first_test.coverage" NAME="first_test Coverage Results" MODIFIED="1774879026615" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
-    <SUITE FILE_PATH="coverage/testomat_test$.coverage" NAME=" Coverage Results" MODIFIED="1781865056873" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/testomat_test$.coverage" NAME=" Coverage Results" MODIFIED="1781869401043" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/testomat_test$main.coverage" NAME="main Coverage Results" MODIFIED="1774870236160" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
